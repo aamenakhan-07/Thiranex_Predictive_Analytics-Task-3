@@ -1,0 +1,80 @@
+=================================================================
+PREDICTIVE ANALYTICS USING HISTORICAL DATA
+BUSINESS INSIGHTS AND FORECASTING REPORT
+=================================================================
+
+1. PROJECT OVERVIEW
+-----------------------------------------------------------------
+Project: Predictive Analytics Using Historical Data
+Dataset: Simulated Historical Sales Dataset
+Historical Period: January 2023 - December 2025
+Total Historical Records: 36
+Forecast Period: January 2026 - June 2026
+
+2. HISTORICAL SALES ANALYSIS
+-----------------------------------------------------------------
+Total Revenue: Rs. 17,585,991.85
+Total Orders: 4207
+Total Units Sold: 13654
+Average Monthly Revenue: Rs. 488,499.77
+
+Year-wise Revenue:
+2023: Rs. 4,453,117.45
+2024: Rs. 5,866,428.35
+2025: Rs. 7,266,446.05
+
+Highest Revenue Month:
+December 2025 - Rs. 877,871.60
+
+Lowest Revenue Month:
+February 2023 - Rs. 251,288.96
+
+3. MODEL INFORMATION
+-----------------------------------------------------------------
+Algorithm: Linear Regression
+Additional Features: Seasonal Sin and Cos
+Training Records: 30
+Testing Records: 6
+
+4. MODEL PERFORMANCE
+-----------------------------------------------------------------
+Mean Absolute Error (MAE): Rs. 68,846.69
+Root Mean Squared Error (RMSE): Rs. 89,686.42
+Mean Absolute Percentage Error (MAPE): 9.66%
+
+5. FUTURE REVENUE FORECAST
+-----------------------------------------------------------------
+January 2026: Rs. 673,869.95
+February 2026: Rs. 655,815.76
+March 2026: Rs. 646,021.11
+April 2026: Rs. 649,870.73
+May 2026: Rs. 669,093.36
+June 2026: Rs. 701,298.56
+
+Average Forecast Revenue: Rs. 665,994.91
+
+Highest Forecast: June 2026 - Rs. 701,298.56
+
+Lowest Forecast: March 2026 - Rs. 646,021.11
+
+Forecast change from January to June: 4.07%
+
+6. KEY BUSINESS INSIGHTS
+-----------------------------------------------------------------
+1. The dataset contains 36 months of simulated historical sales.
+2. Historical revenue shows a growing overall business trend.
+3. The model uses time and seasonal features to predict revenue.
+4. The test-set MAPE is 9.66%.
+5. June 2026 has the highest predicted revenue in the forecast period.
+6. The forecast estimates monthly revenue trends, not guaranteed actual sales.
+
+7. CONCLUSION
+-----------------------------------------------------------------
+The project demonstrates how historical sales data can be cleaned, analyzed and used to build a revenue forecasting model.
+Linear Regression with seasonal features was trained and evaluated using a chronological train-test split.
+The generated forecasts provide an illustrative view of possible future revenue trends.
+The dataset is simulated and the predictions should not be treated as actual company sales or guaranteed business results.
+
+=================================================================
+END OF REPORT
+=================================================================
